@@ -23,18 +23,6 @@
 
 * `user_id` references `users` table
 
-## `likes`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| post_id       | integer   | indexed, foreign key           |
-| user_id       | integer   | not null, indexed, foreign key |
-| comment_id    | integer   | indexed, foreign key           |
-
-* `user_id` references `users` table
-* `post_id` references `posts` table
-* `comment_id` references `comments` table
 
 ## `comments`
 
@@ -43,9 +31,21 @@
 | id           | integer   | not null, primary key |
 | user_id      | integer   | not null, foreign key |
 | post_id      | integer   | not null              |
-| comment_text | integer   | not null              |
+| comment_text | varchar   | not null              |
 | created_at   | datetime  | not null              |
 | updated-at   | datetime  | not null              |
 
 * `user_id` references `users` table
 * `post_id` references `posts` table
+
+## `comments on comments`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| comment_text  | varchar   | indexed, foreign key           |
+| comment_id    | integer   | indexed, foreign key           |
+
+* `comment_id` references `comments` table
+
+
