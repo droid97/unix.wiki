@@ -26,3 +26,10 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in admin user may rate a post.
   * `GET /api/post/<int:id>/rate`
   * `POST /api/post/new-rate`
+
+## like a comment
+* A logged in member user may get, add, and delete likes.
+
+  * `GET /api/posts/<int:id>/likes`
+  * `POST /api/posts/<int:id>/likes`
+  * `DELETE /api/posts/<int:id>/likes/<int:id>`
