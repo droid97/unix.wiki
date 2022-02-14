@@ -27,7 +27,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /api/post/<int:id>/rate`
   * `POST /api/post/new-rate`
 
-## Like a comment
+## Like a post
 * A logged in member user may get, add, and delete likes.
 
   * `GET /api/posts/<int:id>/likes`
