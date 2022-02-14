@@ -9,7 +9,6 @@ As an unregistered User, I want to create an account using a sign-up form.
 - [ ] The user has some indication that the user is now logged in. 
 
 ### When I submit invalid data on the /signup form:
-- [ ] If the username/email already exists, the signup form fails
 - [ ] A message is displayed to the end user indicating which fields are invalid. 
  
 
@@ -79,17 +78,22 @@ As a registered User, I want to create a comment on any post posted.
 ### Delete a Comment
 - [ ] A button is available to delete my comment.
 
-## ***Likes Functionality Complete***
-As a registered User, I want to give a like on any post. 
+## ***Comment on comment Functionality Complete***
+As a registered User, I want to create a comment on any comment posted. 
 ### **Acceptance Criteria**
-### Create a Like
-- [ ] An on/off like button is available to give a like to any post posted.
+### Create a Comment on a comment
+- [ ] A text area is available to comment on any comment.
 
-### View Likes
-- [ ] A counter for all likes of a given post will appear on the bottom of the picture, after the caption.
+### Read Comments
+- [ ] My new comment will appear on the bottom of the comment´s comment section.
 
-### Unlike
-- [ ] A button is available to unlike any post I have already liked.
+### Edit a Comment
+- [ ] A button is available to edit comments that I have made on comments.
+- [ ] An input box will be displayed to edit the comment I want to change.
+
+### Delete a Comment
+- [ ] A button is available to delete my comment on the comment.
+
 
 
 ## ***Post Feed Functionality Complete***
