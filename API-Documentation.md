@@ -22,6 +22,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PATCH /api/posts/<int:id>/comments/<int:id>`
   * `DELETE /api/posts/<int:id>/comments/<int:id>`
 
+## Rate
 * A logged in admin user may rate a post.
   * `GET /api/post/<int:id>/rate`
   * `POST /api/post/new-rate`
