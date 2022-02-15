@@ -78,6 +78,7 @@ As a registered User, I want to create a comment on any post posted.
 ### Delete a Comment
 - [ ] A button is available to delete my comment.
 
+
 ## ***Comment on comment Functionality Complete***
 As a registered User, I want to create a comment on any comment posted. 
 ### **Acceptance Criteria**
@@ -94,6 +95,18 @@ As a registered User, I want to create a comment on any comment posted.
 ### Delete a Comment
 - [ ] A button is available to delete my comment on the comment.
 
+
+## ***Likes Functionality Complete***
+As a registered User, I want to create a like on any post posted. 
+### **Acceptance Criteria**
+### Create a Like
+- [ ] A like area is available to add a like on any post.
+
+### Read Likes
+- [ ] My new like will appear on the bottom of the posts section.
+
+### Delete a Like
+- [ ] A button is available to delete my like.
 
 
 ## ***Post Feed Functionality Complete***
