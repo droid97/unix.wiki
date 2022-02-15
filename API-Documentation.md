@@ -23,7 +23,12 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/posts/<int:id>/comments/<int:id>`
 
 
+## Like
+* A logged in member user may get, add and delete likes.
 
+  * `GET /api/posts/<int:id>/likes`
+  * `POST /api/posts/<int:id>/likes`
+  * `DELETE /api/posts/<int:id>/likes/<int:id>`
 
 ## Comment on comment
   * `GET /api/comments/<int:id>/comment`
