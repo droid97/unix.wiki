@@ -19,7 +19,7 @@
 * Logged in users can delete comments they have made on posts. (DELETE)
 
 4. Likes
-*All users can see how many likes a post has. (READ)
+* All users can see how many likes a post has. (READ)
 *Logged in users can like posts. (CREATE)
 *Logged in users unlike a post that they have previously liked. (DELETE)
 
