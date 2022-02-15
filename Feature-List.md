@@ -18,6 +18,11 @@
 * Logged in users can update comments they have made on posts. (UPDATE)
 * Logged in users can delete comments they have made on posts. (DELETE)
 
+Likes
+*All users can see how many likes a post has. (READ)
+*Logged in users can like posts. (CREATE)
+*Logged in users unlike a post that they have previously liked. (DELETE)
+
 4. Comments on Comments 
 * All users can see the comments for any comment that they look at. (READ)
 * Logged in users can comment a comment. (CREATE)
