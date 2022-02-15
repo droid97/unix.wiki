@@ -22,6 +22,19 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PATCH /api/posts/<int:id>/comments/<int:id>`
   * `DELETE /api/posts/<int:id>/comments/<int:id>`
 
+## `likes`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| post_id       | integer   | indexed, foreign key           |
+| user_id       | integer   | not null, indexed, foreign key |
+| comment_id    | integer   | indexed, foreign key           |
+
+* `user_id` references `users` table
+* `post_id` references `posts` table
+* `comment_id` references `comments` table
+
 ## Comment on comment
   * `GET /api/comments/<int:id>/comment`
   * `POST /api/comments/<int:id>/comment`
