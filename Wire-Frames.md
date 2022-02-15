@@ -5,4 +5,4 @@
 ## Single Post
 ![Single Post](https://github.com/droid97/fp-wa/blob/main/Screen%20Shot%202022-02-15%20at%2010.43.41.png)
 ## Create Post
-![Create Post](https://i.imgur.com/IJpTCkt.png)
+![Create Post](https://github.com/droid97/fp-wa/blob/main/Screen%20Shot%202022-02-15%20at%2010.56.14.png)
