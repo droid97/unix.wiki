@@ -40,6 +40,19 @@
 * `user_id` references `users` table
 * `post_id` references `posts` table
 
+## `likes`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| post_id       | integer   | indexed, foreign key           |
+| user_id       | integer   | not null, indexed, foreign key |
+| comment_id    | integer   | indexed, foreign key           |
+
+* `user_id` references `users` table
+* `post_id` references `posts` table
+* `comment_id` references `comments` table
+
 ## `comments on comments`
 
 | column name   | data type | details                        |
