@@ -1,4 +1,4 @@
-![Data base schema](https://github.com/droid97/fp-wa/blob/main/Screen%20Shot%202022-02-14%20at%2016.56.27.png)
+![Data base schema](https://github.com/droid97/fp-wa/blob/main/Screen%20Shot%202022-02-15%20at%2013.51.44.png)
 
 ## `users`
 
