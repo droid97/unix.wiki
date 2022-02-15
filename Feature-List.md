@@ -20,8 +20,8 @@
 
 4. Likes
 * All users can see how many likes a post has. (READ)
-*Logged in users can like posts. (CREATE)
-*Logged in users unlike a post that they have previously liked. (DELETE)
+* Logged in users can like posts. (CREATE)
+* Logged in users unlike a post that they have previously liked. (DELETE)
 
 5. Comments on Comments 
 * All users can see the comments for any comment that they look at. (READ)
