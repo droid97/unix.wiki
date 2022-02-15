@@ -6,4 +6,4 @@ Unix is a social media app to to post, comment, rate and like for all things gam
  - [User Stories](./user-stories)
  - [Database Schema](./database-schema)
  - [Frontend Routes](./frontend-routes)
- - [Backend Routes](./backend-routes)
+ 
